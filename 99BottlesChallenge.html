@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>title</title>
+</head>
+
+<body>
+  <script>
+    // write your code here
+    // https://www.99-bottles-of-beer.net/lyrics.html
+    let numberOfBottles = 99;
+
+    while (numberOfBottles > 0) {
+      const bottleWord = numberOfBottles === 1 ? "bottle" : "bottles";
+      console.log(
+        `${numberOfBottles} ${bottleWord} of beer on the wall, ${numberOfBottles} ${bottleWord} of beer.`
+      );
+
+      numberOfBottles -= 1;
+      const nextBottleWord = numberOfBottles === 1 ? "bottle" : "bottles";
+      const nextLine =
+        numberOfBottles > 0
+          ? `Take one down and pass it around, ${numberOfBottles} ${nextBottleWord} of beer on the wall.`
+          : "Take one down and pass it around, no more bottles of beer on the wall.";
+      console.log(nextLine);
+      console.log("");
+    }
+
+    console.log(
+      "No more bottles of beer on the wall, no more bottles of beer."
+    );
+    console.log(
+      "Go to the store and buy some more, 99 bottles of beer on the wall."
+    );
+
+
+  </script>
+</body>
+
+</html>

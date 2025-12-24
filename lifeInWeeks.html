@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>title</title>
+</head>
+
+<body>
+  <script>
+    // write your code here
+    function lifeInWeeks(age) {
+      const yearsRemaining = 90 - age;
+      if (yearsRemaining < 0) {
+        console.log("You have already surpassed the target age of 90.");
+        return;
+      }
+
+      const days = yearsRemaining * 365;
+      const weeks = yearsRemaining * 52;
+      const months = yearsRemaining * 12;
+      console.log(`You have ${days} days, ${weeks} weeks, and ${months} months left.`);
+    }
+
+    const ageInput = prompt("What is your current age?");
+    const age = Number(ageInput);
+
+    if (Number.isNaN(age)) {
+      console.log("Please provide a valid number for your age.");
+    } else {
+      lifeInWeeks(age);
+    }
+
+
+  </script>
+</body>
+
+</html>

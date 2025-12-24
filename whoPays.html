@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>title</title>
+</head>
+
+<body>
+    <script>
+        function whoPays() {
+            //write your code here
+            const namesInput = prompt("Enter the names of everyone, separated by commas");
+            if (namesInput === null) {
+                return "Nobody";
+            }
+
+            const names = namesInput
+                .split(",")
+                .map((name) => name.trim())
+                .filter((name) => name.length > 0);
+
+            if (names.length === 0) {
+                return "Nobody";
+            }
+
+            const payerIndex = Math.floor(Math.random() * names.length);
+            return names[payerIndex];
+        }
+
+        console.log(whoPays() + " is going to buy lunch today!");
+
+    </script>
+</body>
+
+</html>
